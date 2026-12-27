@@ -32,9 +32,14 @@ func _physics_process(delta: float) -> void:
 	else:
 		beat = 0
 
-func get_don_pressed() -> bool:
+func is_don_pressed() -> bool:
 	var pressed: bool = false
-	if Input.is_action_just_pressed("don_1"):
+	if Input.is_action_just_pressed("don_1") || Input.is_action_just_pressed("don_2"):
 		pressed = true
 	return pressed
-		
+
+func is_ka_pressed() -> bool:
+	var pressed: bool = false
+	if Input.is_action_just_pressed("ka_1") || Input.is_action_just_pressed("ka_2"):
+		pressed = true
+	return pressed

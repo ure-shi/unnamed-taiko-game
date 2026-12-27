@@ -10,7 +10,6 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	# controls visibility of slices
 	if Input.is_action_just_pressed("don_1"):
-		print("don_1")
 		$don_1.visible = true
 	if Input.is_action_just_released("don_1"):
 		$don_1.visible = false
