@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c6sbx6wokfj27"]
+
+[node name="measure" type="Node2D" unique_id=525794419]
+
+[node name="counter_control" type="Control" parent="." unique_id=1166670866]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="measure_label" type="Label" parent="counter_control" unique_id=944504137]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0

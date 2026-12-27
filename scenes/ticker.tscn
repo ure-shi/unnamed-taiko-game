@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://4d3jwus2medx"]
+
+[ext_resource type="Script" uid="uid://d228f3si2fxjk" path="res://scenes/ticker.gd" id="1_bdnu0"]
+
+[node name="beat" type="Node2D" unique_id=437140428]
+script = ExtResource("1_bdnu0")
+
+[node name="counter_control" type="Control" parent="." unique_id=276673199]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="beat_label" type="Label" parent="counter_control" unique_id=1983447879]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0

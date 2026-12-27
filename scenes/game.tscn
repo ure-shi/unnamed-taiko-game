@@ -1,10 +1,30 @@
 [gd_scene format=3 uid="uid://cyspmfj7n7mut"]
 
+[ext_resource type="Script" uid="uid://lml6uulhjr64" path="res://scenes/Global.gd" id="1_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://cc0sixtxidx8j" path="res://scenes/donko.tscn" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://4d3jwus2medx" path="res://scenes/ticker.tscn" id="2_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://c5sph08heoke6" path="res://scenes/points.tscn" id="3_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://c6sbx6wokfj27" path="res://scenes/measure.tscn" id="5_iywne"]
+[ext_resource type="Script" uid="uid://3606xtoigbka" path="res://scenes/measure.gd" id="6_p57ef"]
+[ext_resource type="Script" uid="uid://duyl8qs178xb" path="res://scenes/note.gd" id="7_u5sy4"]
 
 [node name="Game" type="Node2D" unique_id=1711026092]
+script = ExtResource("1_lbhrr")
 
 [node name="donko" parent="." unique_id=1498069345 instance=ExtResource("1_uwrxv")]
 position = Vector2(640, 360)
 
-[node name="Timer" type="Timer" parent="." unique_id=958376503]
+[node name="hud" type="Node2D" parent="." unique_id=550222475]
+
+[node name="beat" parent="hud" unique_id=437140428 instance=ExtResource("2_yqjtg")]
+position = Vector2(214, 74)
+
+[node name="points" parent="hud" unique_id=1248541594 instance=ExtResource("3_lnu2h")]
+position = Vector2(60, 44)
+
+[node name="measure" parent="hud" unique_id=525794419 instance=ExtResource("5_iywne")]
+position = Vector2(62, 121)
+script = ExtResource("6_p57ef")
+
+[node name="note" type="Node2D" parent="." unique_id=462506096]
+script = ExtResource("7_u5sy4")

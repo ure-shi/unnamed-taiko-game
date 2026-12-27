@@ -29,3 +29,6 @@ func _process(delta: float) -> void:
 		$ka_2.visible = true
 	if Input.is_action_just_released("ka_2"):
 		$ka_2.visible = false
+
+func _physics_process(delta: float) -> void:
+	pass

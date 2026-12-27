@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c5sph08heoke6"]
+
+[ext_resource type="Script" uid="uid://tguwy8q6bogi" path="res://scenes/points.gd" id="1_qq43p"]
+
+[node name="points" type="Node2D" unique_id=1248541594]
+script = ExtResource("1_qq43p")
+
+[node name="Control" type="Control" parent="." unique_id=125627658]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Control" unique_id=824543272]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
